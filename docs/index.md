@@ -2,11 +2,28 @@
 
 Two ways for a player to move the game camera. Both are view-side only: nothing here enters the simulation.
 
-- Version 0.1.0, engine 0.9, requires the engine modules `camera`, `input`, `render`
+- Version 0.2.0, engine 0.9, requires the engine modules `camera`, `input`, `render`
 - `view/Orbit.h`: `camrig::OrbitControl`, turning and zooming the engine's `camera::Brain` (third person spring arm, the scene's virtual cameras, cutscenes)
 - `view/Side2D.h`: `camrig::Side2DCamera`, an orthographic side view on the XY plane that follows a point (`mealkit.project` `view2d`)
 
 A game with a fixed camera, a camera placed in the scene, or its own rules needs neither: keep a few lines in your `source/view/` instead.
+
+## Designer surface
+
+System `camrig`, a view system: composition turns it on and gives its numbers, and nothing of it enters the simulation (engine docs/MODULES.md "Registered systems").
+
+| | |
+|---|---|
+| Attaches to | `kind Match` |
+| Numbers | `camrig::Tuning`: `sensitivity`, `zoomStep` (`camrig::orbitSettings` gives `OrbitSettings`) |
+| Rows | none |
+| Scene objects | none |
+| Events | none |
+| Actions | none |
+| UI bindings | none |
+| Rule conditions and effects | none |
+
+View code reads them with `runner.viewSettings<camrig::Tuning>("camrig")`.
 
 ## Adding
 
