@@ -2,11 +2,17 @@
 
 Two ways for a player to move the game camera. Both are view-side only: nothing here enters the simulation.
 
-- Version 0.2.0, engine 0.9, requires the engine modules `camera`, `input`, `render`
+- Version 0.3.0, engine 0.9, requires the engine modules `camera`, `input`, `render`
 - `view/Orbit.h`: `camrig::OrbitControl`, turning and zooming the engine's `camera::Brain` (third person spring arm, the scene's virtual cameras, cutscenes)
 - `view/Side2D.h`: `camrig::Side2DCamera`, an orthographic side view on the XY plane that follows a point (`mealkit.project` `view2d`)
 
 A game with a fixed camera, a camera placed in the scene, or its own rules needs neither: keep a few lines in your `source/view/` instead.
+
+## In the editor
+
+[Modules] > camrig > **Demo**, once the project's game code is built. A small scene to turn, zoom and follow in, with every setting beside it: the way to find numbers for your game before writing them down. The window ends with the code a game needs for it.
+
+![The camrig demo](images/demo.png)
 
 ## Designer surface
 
@@ -74,4 +80,5 @@ cam.apply(ctx.viewport, rig, frame);        // orthographic view → frame
 
 ## Version history
 
+- 0.3.0: demo in the editor (`editor/`)
 - 0.1.0: first version, from the engine 0.9.7 samples' orbit input and the `empty2d` template's follow camera
