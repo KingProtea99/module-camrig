@@ -4,7 +4,9 @@ name camrig
 version 0.3.0
 engine 0.9
 title Camera rigs
-summary Player camera controls: orbit and zoom over the engine's camera brain, and a 2D side-view follow camera
+summary Orbit and zoom camera, and a 2D side-view follow camera
+category characters
+features Orbit around a character | Zoom | 2D side-view follow
 tags camera view 2d
 icon camera
 requires camera 0.1 input 0.1 render 0.4
