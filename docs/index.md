@@ -2,7 +2,7 @@
 
 Two ways for a player to move the game camera. Both are view-side only: nothing here enters the simulation.
 
-- Version 0.4.1, engine 0.9, requires the engine modules `camera`, `input`, `render`
+- Version 0.4.1, engine 0.9.74, requires the engine modules `camera`, `input`, `render`
 - `view/Orbit.h`: `camrig::OrbitControl`, turning and zooming the engine's `camera::Brain` (third person spring arm, the scene's virtual cameras, cutscenes)
 - `view/Side2D.h`: `camrig::Side2DCamera`, an orthographic side view on the XY plane that follows a point (`mealkit.project` `view2d`)
 
